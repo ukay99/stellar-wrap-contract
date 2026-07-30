@@ -1,6 +1,8 @@
 import sys
 import os
 
+import utils.transport
+import utils.session
 if len(sys.argv) < 2:
     sys.exit(1)
 
